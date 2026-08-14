@@ -1,7 +1,7 @@
 ## Sobre mim
 
 - 🤔 Explorando novas tecnologias e desenvolvendo soluções de software.
-- 🎓 Estudando Análise e Desenvolvimento de Sistemas na FIAP.
+- 🎓 Formado em Análise e Desenvolvimento de Sistemas na FIAP.
 - 🌱 Aprendendo mais sobre Java, APIs Rest, C#, React, MySQL.
 
 ## Minhas Skills
