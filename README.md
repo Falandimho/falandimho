@@ -12,7 +12,7 @@ Trabalho principalmente com **Java + Spring Boot** no back-end e **React + TypeS
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [**FinTrack**](https://github.com/Falandimho/fintrack-app) | Controle financeiro pessoal com login, lançamentos, categorias e gráficos | Java 17, Spring Boot, Spring Security (JWT), JPA, MySQL, React 19, TypeScript, Tailwind, Docker |
+| [**FinTrack**](https://github.com/Falandimho/fintrack-app) | Controle financeiro pessoal com login, lançamentos, categorias e gráficos, [no ar no Render](https://fintrack-anthony.onrender.com) | Java 17, Spring Boot, Spring Security (JWT), JPA, MySQL, React 19, TypeScript, Tailwind, Docker |
 | [**InclusivaJobs (Spring)**](https://github.com/Falandimho/inclusiva-jobs) | API REST de gestão de vagas | Java, Spring Boot, Spring Data JPA, Flyway, JUnit 5 |
 | [**InclusivaJobs (.NET)**](https://github.com/Falandimho/inclusivaJobs-aspnet) | Plataforma web de vagas inclusivas | C#, ASP.NET Core MVC, Entity Framework Core, SQL Server, Docker |
 | [**Tecboard**](https://github.com/Falandimho/tecboard) | Cadastro de eventos de tecnologia, [no ar na Vercel](https://anthony-tecboard.vercel.app/) | React, JavaScript, Vite |
